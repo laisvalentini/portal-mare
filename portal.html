@@ -913,7 +913,7 @@ function renderMissoes() {
     ${pendentes.length ? `
     <div class="card mb16">
       <div class="sh" style="margin-bottom:4px;"><h2 style="font-size:16px;">🎯 Pendentes</h2>
-        <span class="tag tag-pending" style="margin-left:auto;">${pendentes.length} missã${pendentes.length!==1?'ões':'o'}</span>
+        <span class="tag tag-pending" style="margin-left:auto;">${pendentes.length} ${pendentes.length!==1?'missões':'missão'}</span>
       </div>
       <div style="font-size:12px;color:var(--muted);margin-bottom:16px;">Complete essas missões para avançar na mentoria</div>
       ${pendHtml}
